@@ -1,0 +1,16 @@
+DATABASE_URL="postgresql+psycopg2://postgres:postgres@localhost:5432/postgres"
+PRODUCTION=False
+
+SUPABASE_URL=https://wiclsnuggqwyjfhuoqoy.supabase.co
+SUPABASE_KEY=sb_secret_pdO59W6zwxVey_sNs0Kc6Q_ZodN0dtN
+
+ADMIN_USERNAME=admin
+ADMIN_PASSWORD=password
+
+RESEND_API_KEY=re_Nhvt1dyC_LLxczTWGvxC7vbTdnRXQJfRj
+OPENAI_API_KEY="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"
+
+QDRANT_API_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY2Nlc3MiOiJtIn0.o6BC5tDSzBsSzGcO2JI1C0EzconpIZGcYzDYJfPLX3E
+QDRANT_URL=https://066ed75b-363b-4323-a6ba-bec2886e8688.europe-west3-0.gcp.cloud.qdrant.io
+
+BRAINTRUST_API_KEY=sk-DeRINE3TE6Ps2KxRSJ1S7W5HuiyGFiZS06nhzmbS71hzQxmx
